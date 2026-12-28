@@ -129,7 +129,7 @@ export default function About() {
             {/* Photo Container */}
             <div className={`w-full h-full border border-dashed border-cyber-cyan/50 bg-[#080808] flex items-center justify-center overflow-hidden transition-all duration-500 box-glow-cyan filter grayscale group-hover:grayscale-0 ${isGlitching ? 'bg-red-500/20 mix-blend-difference' : ''}`}>
               {/* Replace src with actual photo later */}
-              <img src="https://res.cloudinary.com/dx1zgcm3j/image/upload/v1773924135/Tanishq_Pic_ssaqlm.jpg" alt="Tanishq Zope" className={`w-full h-full object-cover transition-opacity ${isGlitching ? 'opacity-100 invert sepia hue-rotate-180' : 'opacity-50 group-hover:opacity-100'}`} />
+              <img src="https://res.cloudinary.com/dx1zgcm3j/image/upload/v1798480106/My_Headshot_Pic_fhluei.png" alt="Tanishq Zope" className={`w-full h-full object-cover transition-opacity ${isGlitching ? 'opacity-100 invert sepia hue-rotate-180' : 'opacity-50 group-hover:opacity-100'}`} />
               <div className={`absolute font-orbitron transition-opacity ${isGlitching ? 'text-red-500 text-2xl animate-ping' : 'text-cyber-cyan opacity-50 group-hover:opacity-0'}`}>
                 {isGlitching ? 'ERR_OVERLOAD' : 'PHOTO'}
               </div>
